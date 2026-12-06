@@ -118,7 +118,7 @@ local autoSellPetsByName = {
     ["Tuskfrost"] = true,
     ["Polaris Owl"] = true,
     ["Glacier Lynx"] = true,
-    ["TriceFrost Hydra"] = true
+    ["Tricefrost Hydra"] = true
 }
 
 -- Toggle Button Action
